@@ -1,0 +1,12 @@
+# python-website-monitor — dependencies
+# pip install -r requirements.txt
+
+# Required
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+
+# Optional — Telegram alerts
+# python-telegram-bot>=20.0
+
+# Optional — run as background service
+# schedule>=1.2.0
